@@ -10,7 +10,7 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=FACC15&center=true&vCenter=true&width=720&height=45&lines=Grade+11+Commerce+student;Building+J.A.R.V.I.S.;Learning+Java+%2B+Paper+API;Turning+random+ideas+into+actual+projects"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=FACC15&center=true&vCenter=true&width=720&height=45&lines=Grade+11+Commerce+student;Building+Sentry.;Building+Minecraft+Paper+Plugins;Turning+random+ideas+into+actual+projects"
     alt="Typing SVG"
   />
 </p>
