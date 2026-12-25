@@ -10,7 +10,7 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=FACC15&center=true&vCenter=true&width=720&height=45&lines=Grade+11+Commerce+student;Building+Sentry.;Building+Minecraft+Paper+Plugins;Turning+random+ideas+into+actual+projects"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=FACC15&center=true&vCenter=true&width=720&height=45&lines=Building+Sentry.;Building+Minecraft+Paper+Plugins;Turning+random+ideas+into+actual+projects"
     alt="Typing SVG"
   />
 </p>
@@ -20,12 +20,6 @@
     <img
       src="https://img.shields.io/badge/Sentry-2563EB?style=for-the-badge&logo=github&logoColor=white"
       alt="Sentry"
-    />
-  </a>
-  <a href="https://www.linkedin.com/in/sarthak-singh-245993401/">
-    <img
-      src="https://img.shields.io/badge/LinkedIn-FACC15?style=for-the-badge&logo=linkedin&logoColor=111827"
-      alt="LinkedIn"
     />
   </a>
   <a href="https://discord.gg/NjyQrDZkZZ">
